@@ -1,0 +1,20 @@
+[server]
+maxUploadSize = 500
+enableXsrfProtection = false
+enableCORS = false
+maxMessageSize = 500
+fileWatcherType = "none"
+baseUrlPath = ""
+headless = true
+enableWebsocketCompression = false
+runOnSave = false
+
+[browser]
+serverAddress = "localhost"
+gatherUsageStats = false
+serverPort = 8501
+
+# Increase client timeouts
+[client]
+showErrorDetails = true
+toolbarMode = "minimal"
